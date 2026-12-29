@@ -1,0 +1,5 @@
+*.iso
+*.vhd
+*.vhdx
+*.avhdx
+*.vmdk
